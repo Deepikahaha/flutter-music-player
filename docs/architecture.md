@@ -54,7 +54,7 @@ flutter_application_1/
 
 ## 4. Components
 
-The diagram below shows the main parts of the app and how they connect. The editable source is `components.drawio`. Export it as `components.png` in the same folder so the image shows here.
+The diagram below shows the main parts of the app and how they connect. 
 
 ![Component diagram](components.png)
 
