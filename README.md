@@ -113,5 +113,3 @@ I used Claude to plan the requirements and architecture, help write the Flutter 
 __pycache__/
 .pytest_cache/
 ```
-
-Do not ignore `report.html` or `test-results/`, because they are part of the deliverables.
